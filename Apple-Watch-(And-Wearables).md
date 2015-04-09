@@ -9,6 +9,8 @@ https://medium.com/@Citymapper/citymapper-on-apple-watch-843c3e757f58
 
 http://elekslabs.com/2015/01/apple-watch-tesla-car-how-far-can-we-drive-them.html
 
+http://www.theverge.com/2015/4/8/8366841/apple-watch-apps-future
+
 ### Designing for Apple Watch: Getting Started
 http://designmodo.com/design-apple-watch/
 
