@@ -19,3 +19,5 @@ http://elekslabs.com/2015/01/apple-watch-tesla-car-how-far-can-we-drive-them.htm
 https://medium.com/@abrodo/an-exploration-in-material-design-by-feedly-8c1a1cbdfdcd
 
 http://www.cooper.com/prototyping-tools
+
+http://www.git-tower.com/blog/tower2-yosemite-design
