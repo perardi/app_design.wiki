@@ -11,8 +11,6 @@ http://elekslabs.com/2015/01/apple-watch-tesla-car-how-far-can-we-drive-them.htm
 
 http://www.theverge.com/2015/4/8/8366841/apple-watch-apps-future
 
-http://www.theverge.com/2015/4/8/8366841/apple-watch-apps-future
-
 https://www.apple.com/watch/app-store-apps/
 
 ### Designing for Apple Watch: Getting Started
