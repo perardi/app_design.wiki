@@ -13,6 +13,8 @@ http://www.theverge.com/2015/4/8/8366841/apple-watch-apps-future
 
 https://www.apple.com/watch/app-store-apps/
 
+http://watchaware.com/post/8804/heres-how-1password-things-soundhound-and-flipboard-will-look-on-apple-watch
+
 ### Designing for Apple Watch: Getting Started
 http://designmodo.com/design-apple-watch/
 
