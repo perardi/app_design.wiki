@@ -15,6 +15,8 @@ https://www.apple.com/watch/app-store-apps/
 
 http://watchaware.com/post/8804/heres-how-1password-things-soundhound-and-flipboard-will-look-on-apple-watch
 
+http://blog.iconfactory.com/2015/04/twitterrific-for-apple-watch/
+
 ### Designing for Apple Watch: Getting Started
 http://designmodo.com/design-apple-watch/
 
