@@ -13,3 +13,5 @@ http://typeplate.com/
 http://www.targetlocal.co.uk/responsive-web-design-resources/
 
 http://webuild.envato.com/blog/techniques-for-mobile-and-responsive-cross-browser-testing/
+
+http://www.smashingmagazine.com/2015/04/17/using-sketch-for-responsive-web-design-case-study/
