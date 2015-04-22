@@ -19,6 +19,8 @@ http://blog.iconfactory.com/2015/04/twitterrific-for-apple-watch/
 
 http://watchaware.com/watch-apps
 
+http://realm.io/news/watchkit-mistakes/
+
 ### Designing for Apple Watch: Getting Started
 http://designmodo.com/design-apple-watch/
 
