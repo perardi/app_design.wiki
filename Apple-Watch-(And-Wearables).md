@@ -21,6 +21,8 @@ http://watchaware.com/watch-apps
 
 http://realm.io/news/watchkit-mistakes/
 
+https://nozbe.com/blog/applewatch/
+
 ### Designing for Apple Watch: Getting Started
 http://designmodo.com/design-apple-watch/
 
