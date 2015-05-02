@@ -13,6 +13,7 @@ http://patterntap.com/?platform=All&sort_by=created&style=All&terms=&type=69
 http://iosdesign.ivomynttinen.com/
 
 ### Android Design
+http://blog.invisionapp.com/designing-in-the-material-style-without-just-copying-google/
 https://medium.com/@abrodo/an-exploration-in-material-design-by-feedly-8c1a1cbdfdcd
 http://blog.trello.com/we-are-living-in-a-material-world-and-i-am-a-material-girl/
 http://www.materialup.com/
