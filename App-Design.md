@@ -18,6 +18,7 @@ https://medium.com/@abrodo/an-exploration-in-material-design-by-feedly-8c1a1cbdf
 http://blog.trello.com/we-are-living-in-a-material-world-and-i-am-a-material-girl/
 http://www.materialup.com/
 https://medium.com/feedly-behind-the-curtain/first-implementation-of-material-design-by-feedly-fba1494022a4
+http://www.smashingmagazine.com/2015/05/15/sketch-with-material-design/
 
 ### Mac Design
 http://www.git-tower.com/blog/tower2-yosemite-design
