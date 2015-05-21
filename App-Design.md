@@ -14,10 +14,15 @@ http://iosdesign.ivomynttinen.com/
 
 ### Android Design
 http://blog.invisionapp.com/designing-in-the-material-style-without-just-copying-google/
+
 https://medium.com/@abrodo/an-exploration-in-material-design-by-feedly-8c1a1cbdfdcd
+
 http://blog.trello.com/we-are-living-in-a-material-world-and-i-am-a-material-girl/
+
 http://www.materialup.com/
+
 https://medium.com/feedly-behind-the-curtain/first-implementation-of-material-design-by-feedly-fba1494022a4
+
 http://www.smashingmagazine.com/2015/05/15/sketch-with-material-design/
 
 ### Mac Design
