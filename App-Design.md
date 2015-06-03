@@ -5,7 +5,7 @@ http://code.tutsplus.com/tutorials/an-introduction-to-android-transitions--cms-2
 http://code.tutsplus.com/tutorials/windows-phone-8-controls-and-properties--cms-20487
 
 
-
+http://www.smashingmagazine.com/2015/06/03/fitting-after-effects-into-a-ux-workflow/
 
 
 http://patterntap.com/?platform=All&sort_by=created&style=All&terms=&type=69
