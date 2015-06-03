@@ -25,6 +25,8 @@ https://medium.com/feedly-behind-the-curtain/first-implementation-of-material-de
 
 http://www.smashingmagazine.com/2015/05/15/sketch-with-material-design/
 
+http://www.smashingmagazine.com/2015/06/03/fitting-after-effects-into-a-ux-workflow/
+
 ### Mac Design
 http://www.git-tower.com/blog/tower2-yosemite-design
 
