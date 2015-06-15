@@ -23,6 +23,8 @@ http://realm.io/news/watchkit-mistakes/
 
 https://nozbe.com/blog/applewatch/
 
+https://blog.todoist.com/2015/06/10/10-lessons-learned-designing-todoist-apple-watch/
+
 ### Designing for Apple Watch: Getting Started
 http://designmodo.com/design-apple-watch/
 
