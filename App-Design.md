@@ -12,6 +12,7 @@ http://patterntap.com/?platform=All&sort_by=created&style=All&terms=&type=69
 
 http://iosdesign.ivomynttinen.com/
 
+http://bjango.com/articles/1pxisnotenough/
 ### Android Design
 http://blog.invisionapp.com/designing-in-the-material-style-without-just-copying-google/
 
