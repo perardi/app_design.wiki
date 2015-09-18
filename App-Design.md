@@ -14,6 +14,11 @@ http://iosdesign.ivomynttinen.com/
 
 http://bjango.com/articles/1pxisnotenough/
 ### Android Design
+
+http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/
+
+http://romannurik.github.io/AndroidAssetStudio/
+
 http://blog.invisionapp.com/designing-in-the-material-style-without-just-copying-google/
 
 https://medium.com/@abrodo/an-exploration-in-material-design-by-feedly-8c1a1cbdfdcd
